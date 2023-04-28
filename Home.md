@@ -4,6 +4,8 @@ Welcome to the airflow-maintenance-dags wiki!
 
 This repository is home to several Airflow DAGs designed to perform routine maintenance in an Airflow environment.
 
+See the default values for the DAGs [here](https://github.com/oneaudience/airflow-maintenance-dags/blob/master/src/settings.py).
+
 ## DAGs
 
 ### airflow_db_cleanup
